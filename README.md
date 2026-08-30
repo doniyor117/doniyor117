@@ -1,16 +1,31 @@
-## Hi there 👋
+## 🙋‍♂️ Introducing Myself
 
-<!--
-**doniyor117/doniyor117** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[![Brown and Gray Simple Personal LinkedIn Banner](https://github.com/doniyor117/doniyor117/raw/assets/profile_banner20260727.png)](https://github.com/doniyor117/doniyor117/blob/assets/profile_banner20260727.png)
 
-Here are some ideas to get you started:
+Hello, I'm Doniyor. Data analyst with experience in data cleaning, exploratory and statistical analysis, predictive modelling, and reporting.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Querying data using SQL - from simple lookups to multi-table joins and aggregations.
+- From cleaning to training models on messy datasets in Python (pandas).
+- Developing dashboards on Power BI.
+- Data analysis and reporting using Excel and Google Sheets.
+
+### 📚 Projects
+
+Welcome to my portfolio, where I showcase my [projects](https://github.com/doniyor117/portfolio).
+
+### 📌 Currently
+
+- Studying Management at Silk Road International University of Tourism and Cultural Heritage
+- Data Science track at School 21 (peer-to-peer, project-based)
+- Self-taught data analyst - building out my [portfolio](https://github.com/doniyor117/portfolio) and acquiring new skills
+
+### 🛠️ Tools
+
+- Language: SQL, Python
+- Database: Microsoft SQL Server, PostgreSQL
+- Visualization: PowerBI
+
+### 👋🏻 Connect with Me
+
+- [Linkedin](https://www.linkedin.com/in/doniyor-khudoykulov/)
+- Hire me on [Upwork](https://www.upwork.com/freelancers/~01fac04e6523a8f79c)
