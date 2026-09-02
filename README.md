@@ -17,7 +17,7 @@ Welcome to my portfolio, where I showcase my [projects](https://github.com/doniy
 
 - Studying Management at Silk Road International University of Tourism and Cultural Heritage
 - Data Science track at School 21 (peer-to-peer, project-based)
-- Self-taught data analyst - building out my [portfolio](https://github.com/doniyor117/portfolio) and acquiring new skills
+- Self-taught data analyst - building out my portfolio and acquiring new skills
 
 ### 🛠️ Tools
 
