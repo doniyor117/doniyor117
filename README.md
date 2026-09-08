@@ -23,7 +23,7 @@ Welcome to my portfolio, where I showcase my [projects](https://github.com/doniy
 
 - Language: SQL, Python
 - Database: Microsoft SQL Server, PostgreSQL
-- Visualization: PowerBI
+- Visualization: PowerBI, MS Excel
 
 ### 👋🏻 Connect with Me
 
