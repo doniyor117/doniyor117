@@ -9,7 +9,7 @@ Hello, I'm Doniyor. Data analyst with experience in data cleaning, exploratory a
 - Developing dashboards on Power BI.
 - Data analysis and reporting using Excel and Google Sheets.
 
-### 📚 Projects
+### 📚 Portfolio
 
 Welcome to my portfolio, where I showcase my [projects](https://github.com/doniyor117/portfolio).
 
