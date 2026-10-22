@@ -11,7 +11,7 @@ Hello, I'm Doniyor. Data analyst with experience in data cleaning, exploratory a
 
 ### 📚 Portfolio
 
-Welcome to my portfolio, where I showcase my [projects](https://github.com/doniyor117/portfolio).
+Explore my selected projects and case studies on [khudoykulov.uz](https://www.khudoykulov.uz/). The [GitHub project index](https://github.com/doniyor117/portfolio) links to the source work.
 
 ### 📌 Currently
 
